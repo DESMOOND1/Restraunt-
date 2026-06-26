@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@500;700&family=Gabarito:wght@700&family=Mukta:wght@400;700&family=Playpen+Sans:wght@500&family=Roboto+Mono:ital@1&family=Roboto:ital,wght@1,700&display=swap');
+
+* {
+  box-sizing: border-box; /* Good practice to add this to prevent padding from altering widths */
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif; /* Fallback font */
+}
+
+/* Global Section Spacing */
+section {
+  padding: 4rem 5%; /* Adds spacing to the top and bottom of every section, replacing <br> tags */
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 2rem 5%;
+  box-shadow: 0.5rem 1rem rgba(0, 0, 0, .1);
+}
+
+header a {
+  text-decoration: none;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  color: chocolate;
+  font-weight: bolder;
+}
+
+header .logo i {
+  padding-right: .3rem;
+  color: tomato;
+}
+
+.nav_bar a {
+  font-size: 1.5rem;
+  color: #666;
+  margin-left: 2rem;
+}
+
+header .nav_bar a:hover {
+  color: salmon;
+}
+
+/* HOME SECTION */
+.home {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh; /* Ensures the home section takes up the full screen height */
+  padding-top: 10rem; /* Accounts for the fixed header */
+}
+
+.content {
+  flex: 1 1 40rem; /* Flexbox allows this to take up available space naturally */
+}
+
+.content h3 {
+  font-size: 4rem;
+  color: #333;
+  margin: 0;
+}
+
+.content p {
+  font-size: 1.5rem;
+  color: #666;
+  font-family: sans-serif;
+  line-height: 1.5;
+}
+
+/* HOME IMAGE */
+.image {
+  flex: 1 1 30rem; /* Flexbox allows this to sit side-by-side with content */
+  text-align: center;
+}
+
+.image img {
+  width: 80%; /* Takes up 80% of its flex container */
+  max-width: 500px;
+  animation: float 3s linear infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0rem);
+  }
+  50% {
+    transform: translateY(3rem);
+  }
+}
+
+/* GENERAL TYPOGRAPHY */
+.heading {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 3rem;
+}
+
+.heading span {
+  color: orange;
+}
+
+h3 {
+  font-family: cursive;
+  font-size: 1.5rem;
+}
+
+p {
+  font-family: serif;
+}
+
+/* GRID CONTAINERS */
+.box-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2rem; /* Adds space between grid items cleanly */
+  padding: 5px;
+  width: 100%;
+}
+
+div.box {
+  text-align: center; /* Centers content inside the boxes */
+}
+
+div.box img {
+  width: 86%;
+}
+
+div.box h3 {
+  text-align: center;
+}
+
+div.box .rad {
+  border: 1px solid black;
+  background: #e91010;
+  color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* SPECIALITY BOXES */
+.drink {
+  width: 100%; /* Better to use 100% of container in grid */
+  height: 250px; /* Reduced slightly to prevent distortion */
+  object-fit: cover; /* Keeps image proportions nice */
+  padding: 1rem;
+  border: 1px solid rgba(232, 14, 14, 0.3);
+  box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .3);
+  border-radius: .5rem;
+}
+
+/* POPULAR FOOD BOXES */
+.er {
+  border: 1.5px solid rgba(4, 4, 4, 0.3);
+  box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .3);
+  border-radius: .5rem;
+  padding-bottom: 2rem;
+}
+
+.rad {
+  margin-left: 30px;
+  font-size: 1.4rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.3rem;
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+.ertext {
+  font-size: 1.5rem;
+}
+
+.stars {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: gold; /* Added color for stars */
+}
+
+#fish {
+  margin-left: 25px;
+}
+
+/* BUTTONS */
+.btn1 {
+  border: 2px solid rgb(248, 130, 12);
+  font-size: 1.5rem;
+  padding: 0.5rem 1.5rem;
+  background: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  transition: 0.3s;
+}
+
+.btn1:hover {
+  background-color: orange;
+}
+
+/* REVIEWS SECTION */
+.box123 {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 10px;
+  background-color: #f1d4d4;
+  padding-bottom: 4rem;
+  flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+.strt1 {
+  background-color: #666;
+  width: 20%;
+  min-width: 250px;
+  height: 300px;
+  padding: 20px;
+  border-radius: 10%;
+  margin-top: 3rem; /* Adjusted for image overlap */
+  position: relative;
+}
+
+.strt1 h3 {
+  margin-left: 0;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 1.6rem;
+  color: orange;
+}
+
+.strt1 p {
+  margin-top: 15px;
+  color: white;
+  font-size: 1rem; /* Adjusted size to fit */
+  text-align: center;
+}
+
+.strt {
+  text-align: center;
+  margin-top: -60px; /* Pulls image up outside the box */
+}
+
+.strt img {
+  border-radius: 50%;
+  background: white;
+  padding: 0.5rem;
+}
